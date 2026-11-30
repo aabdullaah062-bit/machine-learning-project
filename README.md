@@ -7,6 +7,7 @@ A machine learning project that evaluates the compatibility between candidate re
 ![Python](https://img.shields.io/badge/Python-ML-blue) ![Scikit-learn](https://img.shields.io/badge/scikit--learn-Classification-orange) ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626) ![Dataset](https://img.shields.io/badge/Dataset-Synthetic-lightgrey)
 
 ## Project Highlights
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aabdullaah062-bit/machine-learning-project/blob/main/candidate_matching.ipynb)
 
 | Metric | Result |
 | --- | ---: |
@@ -115,9 +116,10 @@ machine-learning-project/
 └── .gitignore
 ```
 
-- [Project Notebook](./candidate_matching.ipynb)
-- [Dataset Documentation](./dataset_information.docx)
-- [Academic Report](./project_report.pdf)
+- [Open Notebook in Google Colab](https://colab.research.google.com/github/aabdullaah062-bit/machine-learning-project/blob/main/candidate_matching.ipynb)
+- [Download Jupyter Notebook](./candidate_matching.ipynb?raw=true)
+- [Download Dataset Documentation](./dataset_information.docx?raw=true)
+- [Download Project Report](./project_report.pdf?raw=true)
 
 ## Getting Started
 
