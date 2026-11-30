@@ -102,21 +102,22 @@ The notebook includes exploratory plots, model accuracy comparisons, confusion m
 - Matplotlib and Seaborn — data visualization
 - Hugging Face Hub and PyArrow — dataset retrieval and Parquet loading
 
+
 ## Repository Structure
 
-The following structure reflects the original supplied files, with this README replacing `README.txt`.
-
 ```text
-ai-candidate-matching-system/
+machine-learning-project/
 ├── README.md
-├── ml_project .ipynb
-├── DATASET_INFORMATION.docx
-└── AI-Based Candidate Search and Ranking Recruitment System.pdf
+├── candidate_matching.ipynb
+├── dataset_information.docx
+├── project_report.pdf
+├── requirements.txt
+└── .gitignore
 ```
 
-- [Project notebook](ml_project%20.ipynb)
-- [Dataset documentation](DATASET_INFORMATION.docx)
-- [Academic report](AI-Based%20Candidate%20Search%20and%20Ranking%20Recruitment%20System.pdf)
+- [Project Notebook](./candidate_matching.ipynb)
+- [Dataset Documentation](./dataset_information.docx)
+- [Academic Report](./project_report.pdf)
 
 ## Getting Started
 
@@ -136,7 +137,7 @@ python -m pip install pandas numpy scikit-learn matplotlib seaborn huggingface-h
 python -m notebook
 ```
 
-Open `ml_project .ipynb` in Jupyter. The dataset download requires internet access.
+Open `candidate_matching.ipynb` in Jupyter. The dataset download requires internet access.
 
 **Reproducibility note:** The original notebook contains saved execution errors and out-of-order cells. A clean end-to-end run and compatible dependency versions have not yet been verified. The final duplicate precision-recall plotting cell also requires correction.
 
